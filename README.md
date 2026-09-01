@@ -14,7 +14,7 @@ curl https://api.apify.com/v2/key-value-stores/crearcode~latam-tech-jobs/records
 curl https://api.apify.com/v2/key-value-stores/crearcode~latam-tech-jobs/records/meta
 ```
 
-Refreshed every day at 07:00 UTC. Typically **1,400-1,500 postings from ~45 job
+Refreshed every day at 07:00 UTC. Typically **1,350-1,500 postings from ~45 job
 boards**. Around 70 companies are queried; on a given day roughly 30 of them
 have LATAM-eligible roles open — see `/records/meta` for the live count.
 
