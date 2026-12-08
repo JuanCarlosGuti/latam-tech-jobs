@@ -124,9 +124,19 @@ for (const p of all) {
   if (passes(p)) selected.push(p);
 }
 
+// Flatten the salary band into top-level columns so CSV/Excel exports and the table
+// view are usable without unpacking the nested object. The object is kept as well.
+const rows = selected.map((p) => ({
+  ...p,
+  salaryAnnualMin: p.salary?.annualizedMin ?? null,
+  salaryAnnualMax: p.salary?.annualizedMax ?? null,
+  salaryCurrency: p.salary?.currency ?? null,
+  salaryRaw: p.salary?.rawText ?? null,
+}));
+
 // Push in batches: one API call per 500 items instead of one per posting.
-for (let i = 0; i < selected.length; i += 500) {
-  await Actor.pushData(selected.slice(i, i + 500));
+for (let i = 0; i < rows.length; i += 500) {
+  await Actor.pushData(rows.slice(i, i + 500));
 }
 
 const bySource: Record<string, number> = {};

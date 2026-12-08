@@ -5,22 +5,57 @@
     "overview": {
       "title": "Job postings",
       "transformation": {
-        "fields": ["title", "companyName", "locationRaw", "countryCode", "workMode", "salary.annualizedMin", "salary.annualizedMax", "salary.currency", "source", "postedAt", "url"]
+        "fields": [
+          "title",
+          "companyName",
+          "locationRaw",
+          "countryCode",
+          "workMode",
+          "salaryAnnualMin",
+          "salaryAnnualMax",
+          "salaryCurrency",
+          "source",
+          "postedAt",
+          "url"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "title": { "label": "Title" },
-          "companyName": { "label": "Company" },
-          "locationRaw": { "label": "Location" },
-          "countryCode": { "label": "Country" },
-          "workMode": { "label": "Mode" },
-          "salary.annualizedMin": { "label": "Salary min (yr)" },
-          "salary.annualizedMax": { "label": "Salary max (yr)" },
-          "salary.currency": { "label": "Currency" },
-          "source": { "label": "ATS" },
-          "postedAt": { "label": "Posted" },
-          "url": { "label": "URL", "format": "link" }
+          "title": {
+            "label": "Title"
+          },
+          "companyName": {
+            "label": "Company"
+          },
+          "locationRaw": {
+            "label": "Location"
+          },
+          "countryCode": {
+            "label": "Country"
+          },
+          "workMode": {
+            "label": "Mode"
+          },
+          "salaryAnnualMin": {
+            "label": "Salary min (yr)"
+          },
+          "salaryAnnualMax": {
+            "label": "Salary max (yr)"
+          },
+          "salaryCurrency": {
+            "label": "Currency"
+          },
+          "source": {
+            "label": "ATS"
+          },
+          "postedAt": {
+            "label": "Posted"
+          },
+          "url": {
+            "label": "URL",
+            "format": "link"
+          }
         }
       }
     }
