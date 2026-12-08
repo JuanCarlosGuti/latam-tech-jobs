@@ -6,9 +6,8 @@
     "titleIncludes": {
       "title": "Title keywords",
       "type": "array",
-      "description": "Keep postings whose title contains any of these words (case-insensitive). Leave empty for all roles.",
-      "editor": "stringList",
-      "prefill": ["backend", "frontend", "data", "devops", "mobile"]
+      "description": "Keep postings whose title contains any of these words (case-insensitive), e.g. backend, data, react, senior. Leave empty for all roles.",
+      "editor": "stringList"
     },
     "countries": {
       "title": "Countries",
@@ -20,8 +19,7 @@
       "title": "Work mode",
       "type": "array",
       "description": "remote, hybrid, onsite, unknown. Leave empty for all.",
-      "editor": "stringList",
-      "prefill": ["remote", "hybrid"]
+      "editor": "stringList"
     },
     "withSalaryOnly": {
       "title": "Only postings with a published salary",
