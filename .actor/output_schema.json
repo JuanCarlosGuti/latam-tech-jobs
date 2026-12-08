@@ -1,0 +1,31 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Remote & LATAM tech jobs",
+  "description": "Job postings open to candidates in Latin America, filtered by your input, in one normalized schema with annualized salary bands.",
+  "properties": {
+    "jobsJson": {
+      "type": "string",
+      "title": "Matching postings (JSON)",
+      "description": "Every posting that matched your filters, with salary annualized, workMode classified and the latamFriendly flag resolved.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "jobsCsv": {
+      "type": "string",
+      "title": "Matching postings (CSV)",
+      "description": "The same postings as CSV, ready to open in Excel or Google Sheets.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?format=csv"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Feed date, how many postings were in the feed, how many matched, and counts by ATS and work mode.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    },
+    "runInConsole": {
+      "type": "string",
+      "title": "Open this run in Apify Console",
+      "description": "Run detail page with the labelled table view, the log and the input used.",
+      "template": "{{links.consoleRunUrl}}"
+    }
+  }
+}

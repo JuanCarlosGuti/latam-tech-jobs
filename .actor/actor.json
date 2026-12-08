@@ -1,12 +1,17 @@
 {
   "actorSpecification": 1,
   "name": "latam-tech-jobs",
-  "title": "Remote & LATAM Tech Jobs — Free Daily Dataset",
+  "title": "Remote & LATAM Tech Jobs \u2014 Free Daily Dataset",
   "description": "Free, daily-refreshed job postings open to candidates in Latin America: ~1,200 roles from Greenhouse, Lever, Ashby, Workable and Eightfold boards in one JSON schema. Filter by keyword, country, remote/hybrid/onsite and salary. No token, no signup.",
   "version": "0.1",
   "buildTag": "latest",
-  "meta": { "templateId": "ts-empty" },
+  "meta": {
+    "templateId": "ts-empty"
+  },
   "input": "./input_schema.json",
   "dockerfile": "./Dockerfile",
-  "storages": { "dataset": "./dataset_schema.json" }
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "output": "./output_schema.json"
 }
