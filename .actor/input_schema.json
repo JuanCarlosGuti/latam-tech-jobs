@@ -1,0 +1,54 @@
+{
+  "title": "Remote & LATAM Tech Jobs — Free Daily Dataset",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "titleIncludes": {
+      "title": "Title keywords",
+      "type": "array",
+      "description": "Keep postings whose title contains any of these words (case-insensitive). Leave empty for all roles.",
+      "editor": "stringList",
+      "prefill": ["backend", "frontend", "data", "devops", "mobile"]
+    },
+    "countries": {
+      "title": "Countries",
+      "type": "array",
+      "description": "ISO 3166-1 alpha-2 codes, e.g. BR, MX, AR, CO, CL. Leave empty for every country. Remote roles with no country are kept when 'Work mode' includes remote.",
+      "editor": "stringList"
+    },
+    "workMode": {
+      "title": "Work mode",
+      "type": "array",
+      "description": "remote, hybrid, onsite, unknown. Leave empty for all.",
+      "editor": "stringList",
+      "prefill": ["remote", "hybrid"]
+    },
+    "withSalaryOnly": {
+      "title": "Only postings with a published salary",
+      "type": "boolean",
+      "description": "Only ~6% of LATAM postings publish a range; turn this on when you need comparable numbers.",
+      "default": false
+    },
+    "minAnnualSalaryUSD": {
+      "title": "Minimum annual salary (USD-equivalent, approximate)",
+      "type": "integer",
+      "description": "Keep only postings whose annualized maximum salary is at least this, converted to USD at a rough fixed rate. 0 disables the filter.",
+      "default": 0,
+      "minimum": 0
+    },
+    "postedAfter": {
+      "title": "Posted after",
+      "type": "string",
+      "description": "ISO date, e.g. 2026-12-01. Keep only postings published after this date.",
+      "editor": "textfield"
+    },
+    "maxItems": {
+      "title": "Max postings",
+      "type": "integer",
+      "description": "Stop after this many postings. 0 = all.",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}

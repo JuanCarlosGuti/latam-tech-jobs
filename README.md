@@ -1,8 +1,39 @@
-# LATAM-eligible tech jobs — open daily dataset
+# Remote & LATAM Tech Jobs — free daily dataset
 
-A free, daily-refreshed dataset of open tech roles that a candidate **based in
-Latin America** could actually take, normalized into one schema across six
-applicant tracking systems.
+**Free.** A daily-refreshed feed of open tech roles that a candidate **based in
+Latin America** could actually take — remote roles open to the region plus
+positions in Brazil, Mexico, Argentina, Colombia, Chile and the rest of LATAM —
+pulled from companies' own Greenhouse, Lever, Ashby, Workable and Eightfold job
+boards and normalized into one JSON schema. Typically **~1,200 postings from ~45
+companies**, refreshed every morning.
+
+## Run it here (filtered)
+
+Click **Start** with the default input and you get the whole day's feed as a
+dataset you can download as JSON, CSV or Excel. Or filter first:
+
+| Input | What it does |
+|---|---|
+| **Title keywords** | keep roles whose title contains any word (`backend`, `data`, `react`, `senior`…) |
+| **Countries** | ISO codes, e.g. `BR`, `MX`, `CO`; remote roles with no country are kept |
+| **Work mode** | `remote`, `hybrid`, `onsite` |
+| **Only with salary** | ~6% of postings publish a range — keep just those |
+| **Minimum annual salary (USD)** | rough floor on the annualized maximum, converted at fixed rates |
+| **Posted after** | only roles published after a date |
+
+Runs in a few seconds and costs nothing beyond Apify's free plan credit (it
+reads one snapshot, it does not crawl). Schedule it daily and route the dataset
+to Google Sheets, Slack, Airtable or your database with the Apify integrations
+(n8n, Make, Zapier, webhooks) — or query it from an AI agent through the Apify
+MCP server.
+
+**Want more?** Other companies, all eight ATS platforms including Workday and
+SmartRecruiters, fresher-than-daily data, the full description text, or a delta
+feed of only-new postings: that is the paid Actor this feed is built with —
+[Job Postings Scraper — Greenhouse, Lever, Ashby, Workday API](https://apify.com/crearcode/greenhouse-lever-ashby-jobs-api)
+(from $0.60 per 1,000 postings).
+
+## Or read the raw feed directly
 
 No token. No signup. No login. Two URLs:
 
