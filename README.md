@@ -7,6 +7,8 @@ pulled from companies' own Greenhouse, Lever, Ashby, Workable and Eightfold job
 boards and normalized into one JSON schema. Typically **~1,200 postings from ~45
 companies**, refreshed every morning.
 
+![Job postings with annualized salary bands — dataset view in Apify](https://raw.githubusercontent.com/JuanCarlosGuti/latam-tech-jobs/main/assets/dataset-salaries.png)
+
 ## Run it here (filtered)
 
 Click **Start** with the default input and you get the whole day's feed as a
